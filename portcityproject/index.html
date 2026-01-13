@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortCity - Ana Sayfa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>PortCity</h1>
+        <nav>
+            <a href="index.html" class="menu-link active">Ana Sayfa</a>
+            <a href="about.html" class="menu-link">Hakkımızda</a>
+            <a href="services.html" class="menu-link">Hizmetler</a>
+            <a href="contact.html" class="menu-link">İletişim</a>
+        </nav>
+        <button id="theme-btn">🎨 Tema Değiştir</button>
+    </header>
+
+    <main>
+        <h2>Hoş Geldiniz</h2>
+        <p>PortCity'nin eşsiz güzelliklerini keşfedin.</p>
+
+        <div class="image-container">
+            <img id="interactive-img" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="PortCity Manzara">
+            <p><small>(Görsele tıklayarak büyütün)</small></p>
+        </div>
+
+        <div class="like-section">
+            <button id="like-btn">👍 Beğen</button>
+            <p>Beğeni Sayısı: <span id="like-count">0</span></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

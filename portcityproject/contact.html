@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>PortCity - İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>PortCity</h1>
+        <nav>
+            <a href="index.html" class="menu-link">Ana Sayfa</a>
+            <a href="about.html" class="menu-link">Hakkımızda</a>
+            <a href="services.html" class="menu-link">Hizmetler</a>
+            <a href="contact.html" class="menu-link active">İletişim</a>
+        </nav>
+        <button id="theme-btn">🎨 Tema Değiştir</button>
+    </header>
+
+    <main>
+        <h2>Bize Ulaşın</h2>
+        <form id="contact-form">
+            <div class="form-group">
+                <label>Ad Soyad:</label>
+                <input type="text" id="name" placeholder="Adınız">
+            </div>
+            <div class="form-group">
+                <label>E-posta:</label>
+                <input type="email" id="email" placeholder="Email adresiniz">
+            </div>
+            <div class="form-group">
+                <label>Mesaj:</label>
+                <textarea id="message" placeholder="Mesajınız..."></textarea>
+            </div>
+            <button type="submit">Gönder</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
